@@ -1,0 +1,34 @@
+# Compiled output
+target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.eclipse/
+.settings/
+.project
+.classpath
+*.code-workspace
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/timing.properties
+!.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Reports (generated at runtime)
+reports/csv/
+reports/json/
+
+# JVM profiling artifacts
+*.jfr
+*.hprof
